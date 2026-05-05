@@ -114,7 +114,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
             }}
           >
             <div className="text-2xl font-bold" style={{ color: "#635bff" }}>
-              {course.rating}
+              {course.timeline}
             </div>
             <div
               className="text-xs mt-1"
